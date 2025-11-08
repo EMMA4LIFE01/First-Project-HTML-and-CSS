@@ -1,0 +1,284 @@
+*{
+    padding: 0;
+    margin: 0;
+}h1 {
+    text-transform: capitalize;
+    margin-left: 20px;
+    font-family: 'Young Serif', serif;
+}
+.smalltalk {
+    color: hsl(24, 5%, 18%);
+    padding-right: 30px;
+    line-height: 1.3;
+    word-spacing: 1.0px;
+    padding-left: 20px;
+}
+img {
+    width: 100%;
+}
+.pig {
+    margin-left: 20px;
+    font-family: 'Outfit', sans-serif;
+    line-height: 1.5rem;
+    color: hsl(24, 5%, 18%);
+    letter-spacing: 0.05rem;
+}
+.bread {
+    justify-content: center;
+    margin-right: 30px;
+    display: inline-block;
+    background-color: hsl(340, 100%, 97%);
+    padding-top: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    border-radius: 10px;
+    margin-left: 30px;
+    padding-bottom: 10px;
+}
+.bread ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    font-family: 'Outfit', sans-serif;
+    color: hsl(24, 5%, 18%);
+}
+#special {
+    letter-spacing: 0.0rem;
+    line-height: 2.1rem;
+}
+.dude {
+    white-space: nowrap;
+}
+.special {
+    letter-spacing: 0.0rem;
+    white-space: wrap;
+}
+.bread li {
+    margin-bottom: 5px;
+    margin-left: 20px;
+    margin-right: 20px;
+    gap: 11px;
+    line-height: 1.2;
+}
+.mango {
+    font-weight: bolder;
+    font-size: 16px;
+    letter-spacing: 0.025rem;
+    color: hsl(332, 51%, 32%);
+    margin-left: 20px;
+    margin-right: 20px;
+}
+.bread li span {
+    font-weight: bold;
+    display: inline-block;
+}
+.bag {
+    margin-left: 20px;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+    font-family: 'Young Serif', serif;
+    font-size: 40px;
+}
+.van {
+    margin-left: 20px;
+    color: hsl(14, 45%, 36%);
+    font-weight: bold;
+    font-family: 'Young Serif', serif;
+    font-size: 40px;
+    border-top: 1px solid hsla(32, 10%, 34%, 0.555);
+    padding-top: 20px;
+}
+#dance ul {
+    color: hsl(24, 5%, 18%);
+    list-style-type: disc;
+    margin-left: 40px;
+    font-family: 'Outfit', sans-serif;
+}
+.bus ol {
+    margin-left: 50px;
+    color: hsl(24, 5%, 18%);
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: 0.05rem;
+}
+.bus li {
+    line-height: 1.5rem;
+}
+.table {
+    margin-left: 20px;
+    line-height: 3rem;
+    border-collapse: collapse;
+}
+.food {
+    color: hsl(24, 5%, 18%);
+    padding-right: 50px;
+    padding-left: 20px;
+}
+.size {
+    color: hsl(14, 45%, 36%);
+    font-weight: bolder;
+    padding-left: 30px;
+    display: block;
+}
+#size {
+    border-top: 1px solid hsla(32, 10%, 34%, 0.555);
+}
+ @media screen and (min-width:768px) {
+    *{
+        text-align: left;
+    }
+        body {
+            background-color: hsl(340, 100%, 97%);
+        }
+    .wahala {
+            background: hsl(0, 0%, 100%);
+            width: 75vw;
+            display: inline-block;
+            height: 300vh;
+            margin-left: 150px;
+            margin-top: 70px;
+            margin-bottom: 70px;
+            border-radius: 20px;
+            text-align: center;
+        }
+    h1 {
+            text-transform: capitalize;
+            margin-left: 20px;
+            font-family: 'Young Serif', serif;
+            font-size: 50px;
+        }
+    img{
+        border-radius: 25px;
+        margin-top: 30px; 
+        width: 70vw;
+    }
+        .smalltalk {
+            margin-left: 0px;
+            padding-right: 100px;
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.5rem;
+            color: hsl(24, 5%, 18%);
+            letter-spacing: 0.05rem;
+        }
+    
+        .bread {
+            display: block;
+            text-align: left;
+            background-color: hsl(340, 100%, 97%);
+            padding-top: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+            border-radius: 10px;
+            margin-left: 30px;
+            margin-right: 30px;
+            padding-bottom: 10px;
+        }
+    
+        .bread ul {
+            list-style-type: disc;
+            padding-left: 30px;
+            font-family: 'Outfit', sans-serif;
+            color: hsl(24, 5%, 18%);
+        }
+    
+        #special {
+            letter-spacing: 0.0rem;
+            line-height: 2.1rem;
+        }
+    
+        .dude {
+            white-space: nowrap;
+        }
+    
+        .special {
+            letter-spacing: 0.0rem;
+            white-space: wrap;
+        }
+    
+        .bread li {
+            margin-bottom: 5px;
+            margin-left: 20px;
+            margin-right: 20px;
+            gap: 11px;
+            line-height: 1.2;
+        }
+    
+        .mango {
+            font-weight: bolder;
+            font-size: 16px;
+            letter-spacing: 0.025rem;
+            color: hsl(332, 51%, 32%);
+            margin-left: 20px;
+        }
+    
+        .bread li span {
+            font-weight: bold;
+            display: inline-block;
+        }
+    
+        .bag {
+            margin-left: 20px;
+            color: hsl(14, 45%, 36%);
+            font-weight: bold;
+            text-align: left;
+            font-family: 'Young Serif', serif;
+            font-size: 40px;
+        }
+    
+        .van {
+            margin-left: 20px;
+            margin-right: 20px;
+            color: hsl(14, 45%, 36%);
+            text-align: left;
+            font-weight: bold;
+            font-family: 'Young Serif', serif;
+            font-size: 40px;
+            border-top: 1px solid hsla(32, 10%, 34%, 0.555);
+            padding-top: 20px;
+        }
+    
+        #dance ul {
+            color: hsl(24, 5%, 18%);
+            list-style-type: disc;
+            margin-left: 40px;
+            font-family: 'Outfit', sans-serif;
+        }
+        #dance li {
+            padding-left: 20px;
+        }
+    
+        .bus ol {
+            margin-left: 50px;
+            color: hsl(24, 5%, 18%);
+            font-family: 'Outfit', sans-serif;
+            letter-spacing: 0.05rem;
+            padding-right: 50px;
+        }
+    
+        .bus li {
+            line-height: 1.5rem;
+            padding-left: 14px;
+        }
+    .pig{
+        color: hsl(24, 5%, 18%);
+        padding-left: 20px;
+    }
+        .table {
+            margin-left: 20px;
+            line-height: 3rem;
+            border-collapse: collapse;
+        }
+    
+        .food {
+            color: hsl(24, 5%, 18%);
+            padding-right: 250px;
+            padding-left: 50px;
+        }
+    
+        .size {
+            color: hsl(14, 45%, 36%);
+            font-weight: bolder;
+            padding-left: 30px;
+            padding-right: 13px;
+        }
+    
+        #size {
+            border-top: 1px solid hsla(32, 10%, 34%, 0.555);
+        } 
+} 
